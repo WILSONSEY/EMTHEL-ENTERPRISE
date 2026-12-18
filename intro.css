@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f5;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background-color: #102a43;
+}
+
+.logo {
+    color: #e6bd70;
+    font-size: 23px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    color: #e6bd70;
+}
+
+
+    .hero {
+    background:
+        linear-gradient(
+            120deg,
+            rgba(15, 28, 65, 0.82),
+            rgba(35, 65, 120, 0.70),
+            rgba(10, 25, 55, 0.82)
+        ),
+        url("background.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+.hero-content {
+    max-width: 650px;
+}
+
+.welcome {
+    color: #e6bd70;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* BUTTON */
+
+.shop-button {
+    display: inline-block;
+    background-color: #d6a84f;
+    color:  #102a43;
+    padding: 16px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.shop-button:hover {
+    background-color: white;
+    transform: translateY(-3px);
+}
+
+/* ABOUT */
+
+.about {
+    padding: 70px 12%;
+    text-align: center;
+}
+
+.about h2 {
+    color:  #102a43;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 2;
+    color: #555;
+}
+
+/* FOOTER */
+
+footer {
+    background-color:  #102a43;
+    color: white;
+    text-align: center;
+    padding: 35px;
+    line-height: 2;
+}
+
+footer h3 {
+    color: #e6bd70;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+}
