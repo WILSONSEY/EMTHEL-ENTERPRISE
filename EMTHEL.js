@@ -37,8 +37,6 @@ orderForm.addEventListener("submit", function(event) {
     const quantity = document.getElementById("quantity").value;
 
 
-    // CREATE THE WHATSAPP MESSAGE
-
     const message =
         "Hello EMTHEL Enterprise!\n\n" +
         "I would like to place an order.\n\n" +
@@ -50,7 +48,7 @@ orderForm.addEventListener("submit", function(event) {
 
    
 
-    const businessNumber = "233XXXXXXXXX";
+    const businessNumber = "233 505517787";
 
 
 
